@@ -2,6 +2,12 @@
 
 > 📢 **快来频道一起聊天：https://t.me/Wxentry**
 
+> 🕯️ **社区互助**
+>
+> `unidbg-fetch-qsign` / `Shamrock` 作者 **fuqiuluo（伏秋洛，22 岁）** 于 2026-11-25 突发心脏骤停，目前仍在长沙市中心医院急诊 ICU 靠 ECMO 维持、昏迷中。家里没有医保，ECMO 开机 6–7 万、ICU 每天 1–2 万，家属已发起筹款。
+>
+> 进展与核实：[SaveFQL](https://github.com/PangBaiWork/SaveFQL) ｜ 捐款：[轻松筹官方项目页](https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b)（本模块不经手任何善款，请只认官方链接，谨防私聊收款）
+
 面向 **微信 8.0.80** 的 Xposed 模块：安装后只是一个「引导器」，内核从服务器下发、加密加载，功能全部跑在内存里，不在本地留明文代码。
 
 **免费版装好即自动开通，不需要任何激活码**；高级版 / VIP 打赏后获取激活码解锁。
