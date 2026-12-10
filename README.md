@@ -202,7 +202,8 @@ WXEntry 原生适配系统级多用户分身（独立读写 `/data/user/<用户I
 ---
 ## 源码
 
-开源引导器与参考源码发布在 [vividbeacon43/io.github.vividbeacon43.wxentry](https://github.com/vividbeacon43/io.github.vividbeacon43.wxentry)（`source/` 目录），不含签名私钥与激活记录。
+- **本项目为闭源项目，未参考、未借鉴也未搬运任何开源项目**，全部功能均独立分析与编写实现。
+- 早期引导器与基础版本归档存放于 [vividbeacon43/io.github.vividbeacon43.wxentry](https://github.com/vividbeacon43/io.github.vividbeacon43.wxentry)（`source/` 目录，不含最新闭源内核源码、签名私钥与激活记录）。
 
 ## 已知限制
 
